@@ -1,85 +1,147 @@
-/* ChitCat brand tokens and custom classes, extracted from index.html */
-:root {
-      /* Palette A — Loud */
-      --brand-700: #7c3aed; /* violet */
-      --brand-600: #8b5cf6; /* violet */
-      --brand-50:  #f5f3ff; /* soft lilac */
-      --accent-1:  #ff7b54; /* tangerine */
-      --accent-2:  #22d3ee; /* sky/cyan */
-      --accent-3:  #f43f5e; /* pop rose */
-      --lilac-50:  #f6e8ff;
-      --lemon-50:  #fff7cc;
-      --sky-50:    #e6fbff;
-      --ink:       #0b0f12; /* near-black */
-    }
-    html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
-    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; color: var(--ink); }
-    h1, h2, h3, .display { font-family: Rubik, Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+/* ChitCat — flat, solid-colour, cat-themed design system */
 
-    .glass { backdrop-filter: blur(8px); background: rgba(255,255,255,0.7); }
-    .badge { border: 1px solid rgba(0,0,0,0.08); background: linear-gradient(135deg, #ffffff, rgba(139,92,246,0.07)); }
-    .ring-brand { box-shadow: 0 0 0 3px rgba(124,58,237,0.18); }
-
-    .btn-brand { background: linear-gradient(135deg, var(--brand-600), var(--accent-1)); color: #fff; border: none; transition: transform .15s ease, box-shadow .15s ease, filter .15s ease; box-shadow: 0 10px 20px rgba(124,58,237,0.22); }
-    .btn-brand:hover { transform: translateY(-1px); filter: brightness(1.05); box-shadow: 0 12px 24px rgba(124,58,237,0.30); }
-
-    .brand-text { color: var(--brand-700); }
-
-    /* Make link hovers pop without changing HTML classes */
-    header nav a:hover, footer a:hover { color: var(--brand-700) !important; }
-
-    .bg-lilac { background: var(--lilac-50); }
-    .bg-lemon { background: var(--lemon-50); }
-    .bg-sky   { background: var(--sky-50); }
-
-    .hero-bg { background:
-      radial-gradient(800px 500px at -10% -10%, rgba(139,92,246,.25), transparent 60%),
-      radial-gradient(700px 400px at 110% 0%, rgba(255,123,84,.22), transparent 55%),
-      linear-gradient(135deg, var(--brand-50), #ffffff 40%, #ffffff);
-    }
-    .cta-bg { background:
-      radial-gradient(600px 400px at 20% 120%, rgba(34,211,238,.25), transparent 60%),
-      radial-gradient(700px 400px at 100% -20%, rgba(255,123,84,.18), transparent 55%),
-      linear-gradient(135deg, #ffffff, var(--brand-50));
-    }
-    .bg-brand-blob { background: rgba(139,92,246,0.18); }
-
-/* Soft yellow + subtle confetti */
-.included-bg {
-  background:
-    radial-gradient(520px 320px at 12% 110%, rgba(34,211,238,.14), transparent 60%),
-    radial-gradient(580px 360px at 100% -10%, rgba(255,123,84,.12), transparent 55%),
-    linear-gradient(135deg, var(--lemon-50), #ffffff 55%);
-}
-
-    header a img { transition: transform .2s ease; }
-    header a:hover img { transform: rotate(-6deg) scale(1.15); }
-
-    #contact { scroll-margin-top: 5rem; }
-
-
-/* ---------- Direction B: soft modern ---------- */
 :root{
-  --r-lg: 28px;   /* big surfaces */
-  --r-md: 20px;   /* nested surfaces */
-  --r-sm: 14px;   /* inputs */
-  --shadow-soft:    0 20px 50px -24px rgba(76,29,149,.35);
-  --shadow-soft-sm: 0 12px 30px -18px rgba(76,29,149,.28);
-  --hairline: rgba(124,58,237,.10);
+  /* palette */
+  --cream:   #FFF3E4;   /* page ground */
+  --ink:     #15121C;   /* outlines and text */
+  --violet:  #6D28D9;   /* primary action, solid bands */
+  --tang:    #FF6B35;   /* reserved: the tagline only */
+  --mint:    #7BD6A8;
+  --butter:  #FFD447;
+  --peach:   #FFC9B4;
+  --lilac:   #E9DAFF;
+
+  /* legacy names kept so existing markup keeps working */
+  --brand-700: var(--violet);
+  --brand-600: var(--violet);
+  --brand-50:  var(--lilac);
+  --accent-1:  var(--tang);
+  --lilac-50:  var(--lilac);
+  --lemon-50:  var(--butter);
+  --sky-50:    var(--mint);
+
+  --r-lg: 22px;
+  --r-md: 18px;
+  --r-sm: 14px;
+  --line: 2px;
 }
-.card      { background:#fff; border:1px solid var(--hairline); border-radius:var(--r-lg); box-shadow:var(--shadow-soft); }
-.card-sm   { background:#fff; border:1px solid var(--hairline); border-radius:var(--r-md); box-shadow:var(--shadow-soft-sm); }
-.card-quiet{ background:#fff; border:1px solid var(--hairline); border-radius:var(--r-md); }
-.chip      { background:var(--brand-50); color:var(--brand-700); border-radius:999px; border:1px solid var(--hairline); }
 
-/* pill buttons, keeping the existing brand gradient */
-.btn-brand { border-radius:999px; }
-.btn-ghost { background:#fff; color:var(--brand-700); border-radius:999px; box-shadow:inset 0 0 0 1px #ddd6fe; transition:box-shadow .15s ease, transform .15s ease; }
-.btn-ghost:hover { box-shadow:inset 0 0 0 1px var(--brand-600); transform:translateY(-1px); }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body {
+  font-family: Figtree, Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+}
+h1, h2, h3, h4, .display {
+  font-family: Fraunces, Georgia, "Times New Roman", serif;
+  font-weight: 900;
+  letter-spacing: -.02em;
+  line-height: 1.05;
+}
 
-/* softer form controls */
-.field { border-radius:var(--r-sm) !important; border-color:#e7e2f5 !important; }
-.field:focus { border-color:var(--brand-600) !important; }
+/* ---------- surfaces: flat, outlined, no soft shadows ---------- */
+.card, .card-sm, .card-quiet {
+  background:#fff;
+  color: var(--ink);
+  border: var(--line) solid var(--ink);
+  border-radius: var(--r-lg);
+  box-shadow: none;
+}
+.card-sm, .card-quiet { border-radius: var(--r-md); }
 
-/* display type */
-h1,h2,h3,.display{ font-family:'Space Grotesk', Rubik, Inter, system-ui, sans-serif; letter-spacing:-.02em; }
+/* solid colour tiles, used on the price row */
+.tile-butter { background: var(--butter); }
+.tile-mint   { background: var(--mint); }
+.tile-lilac  { background: var(--lilac); }
+.tile-peach  { background: var(--peach); }
+
+/* ---------- chips ---------- */
+.chip {
+  background:#fff;
+  color: var(--ink);
+  border: var(--line) solid var(--ink);
+  border-radius: 999px;
+  font-weight: 600;
+}
+.badge { border: var(--line) solid var(--ink); background:#fff; border-radius:999px; font-weight:600; }
+
+/* the tagline owns tangerine; nothing else uses it */
+.tagline {
+  background: var(--tang);
+  color: #fff;
+  border: var(--line) solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 3px 3px 0 0 var(--ink);
+  font-family: Fraunces, Georgia, serif;
+  font-weight: 900;
+}
+
+/* ---------- buttons ---------- */
+.btn-brand {
+  background: var(--violet);
+  color: #fff;
+  border: var(--line) solid var(--ink);
+  border-radius: 999px;
+  font-weight: 800;
+  box-shadow: 3px 3px 0 0 var(--ink);
+  transition: transform .1s ease, box-shadow .1s ease;
+}
+.btn-brand:hover { transform: translate(2px,2px); box-shadow: 1px 1px 0 0 var(--ink); filter:none; }
+.btn-ghost {
+  background:#fff;
+  color: var(--ink);
+  border: var(--line) solid var(--ink);
+  border-radius: 999px;
+  font-weight: 800;
+  box-shadow: none;
+}
+.btn-ghost:hover { background: var(--lilac); transform:none; }
+.ring-brand { box-shadow: 3px 3px 0 0 var(--ink); }
+
+.brand-text { color: var(--violet); }
+header nav a:hover, footer a:hover { color: var(--violet) !important; }
+
+/* ---------- form controls ---------- */
+.field {
+  border-radius: var(--r-sm) !important;
+  border: var(--line) solid var(--ink) !important;
+  background:#fff;
+}
+.field:focus { outline: none; box-shadow: 3px 3px 0 0 var(--ink); }
+
+/* ---------- bands: solid colour, no gradients ---------- */
+.hero-bg      { background: var(--cream); }
+.cta-bg       { background: var(--lilac); }
+.included-bg  { background: var(--butter); }
+.band-violet  { background: var(--violet); color:#fff; border-top: var(--line) solid var(--ink); border-bottom: var(--line) solid var(--ink); }
+.band-lilac   { background: var(--lilac); }
+.band-cream   { background: var(--cream); }
+.bg-lilac { background: var(--lilac); }
+.bg-lemon { background: var(--butter); }
+.bg-sky   { background: var(--mint); }
+.bg-brand-blob { background: transparent; }
+.glass { backdrop-filter:none; background: var(--cream); }
+
+/* ---------- cat motif: ear notches behind the top of a frame ---------- */
+.ears { position: relative; }
+.ears::before, .ears::after{
+  content:""; position:absolute; top:-18px; width:0; height:0;
+  border-left:20px solid transparent; border-right:20px solid transparent;
+  border-bottom:21px solid var(--ink); z-index:0;
+}
+.ears::before{ left:26px; transform:rotate(-8deg); }
+.ears::after { right:26px; transform:rotate(8deg); }
+.ears > * { position:relative; z-index:1; }
+
+header a img { transition: transform .2s ease; }
+header a:hover img { transform: rotate(-6deg) scale(1.1); }
+#contact { scroll-margin-top: 5rem; }
+
+/* text on the solid violet band: grey utility colours would be unreadable,
+   but anything inside a white card keeps its own ink colour */
+.band-violet .text-neutral-700,
+.band-violet .text-neutral-600,
+.band-violet .text-neutral-500 { color: rgba(255,255,255,.80); }
+.band-violet .card .text-neutral-700,
+.band-violet .card .text-neutral-600,
+.band-violet .card .text-neutral-500 { color: #44405a; }
