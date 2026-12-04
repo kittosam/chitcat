@@ -133,8 +133,11 @@ header nav a:hover, footer a:hover { color: var(--violet) !important; }
 .ears::after { right:26px; transform:rotate(8deg); }
 .ears > * { position:relative; z-index:1; }
 
-header a img { transition: transform .2s ease; }
-header a:hover img { transform: rotate(-6deg) scale(1.1); }
+/* the logo mark is a pair of slit-pupil eyes; they narrow on hover, like a cat's */
+header a .eyes { transition: transform .2s ease; }
+header a:hover .eyes { transform: rotate(-4deg) scale(1.08); }
+.eyes .pupil { transition: rx .25s ease, ry .25s ease; }
+header a:hover .eyes .pupil { rx: 3.2; ry: 3.6; }
 #contact { scroll-margin-top: 5rem; }
 
 /* text on the solid violet band: grey utility colours would be unreadable,
@@ -145,3 +148,31 @@ header a:hover img { transform: rotate(-6deg) scale(1.1); }
 .band-violet .card .text-neutral-700,
 .band-violet .card .text-neutral-600,
 .band-violet .card .text-neutral-500 { color: #44405a; }
+
+/* ---------------------------------------------------------------
+   Readable type scale.
+   Tailwind is injected after this file, so its size utilities win a
+   straight .text-sm fight. Scoping each rule under body raises the
+   specificity just enough to take it back, and touches only the font,
+   never the spacing, so no layout shifts.
+   --------------------------------------------------------------- */
+body{ font-size:1.0625rem; line-height:1.65; }     /* 17px base, was 16 */
+body .text-xs  { font-size:0.8125rem; line-height:1.5;  }  /* 13px, was 12 */
+body .text-sm  { font-size:0.9375rem; line-height:1.6;  }  /* 15px, was 14 */
+body .text-base{ font-size:1.0625rem; line-height:1.65; }  /* 17px, was 16 */
+body .text-lg  { font-size:1.1875rem; line-height:1.6;  }  /* 19px, was 18 */
+body p, body li { text-wrap:pretty; }
+
+/* body copy was sitting at neutral-500/600 on cream, which reads as washed
+   out at small sizes. Darken the two muted greys used for running text. */
+body .text-neutral-600{ color:#4b4551; }
+body .text-neutral-500{ color:#5d5664; }
+
+/* the same problem is worse on the solid violet band, where the muted
+   greys were resolving to 80% white */
+.band-violet .text-neutral-700,
+.band-violet .text-neutral-600,
+.band-violet .text-neutral-500 { color: rgba(255,255,255,.94); }
+.band-violet .card .text-neutral-700,
+.band-violet .card .text-neutral-600,
+.band-violet .card .text-neutral-500 { color:#3b3645; }

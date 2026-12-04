@@ -28,9 +28,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=3">
+  <link rel="stylesheet" href="/styles.css?v=4">
   
-<link rel="icon" href="logo.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="logo-eyes.svg?v=1" type="image/svg+xml">
 
 <!-- Search Console verification (paste your token, then remove after verify) -->
 <meta name="google-site-verification" content="a2lOeJNOE81kpI_cStOVqljcdhUuYQpirbOGQkOgM68" />
@@ -53,17 +53,22 @@
   <header class="sticky top-0 z-50 bg-white/80 glass border-b border-neutral-200/60">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-auto py-2 md:h-16 md:py-0 flex items-center justify-between gap-4 md:gap-8">
       <a href="#home" class="flex items-center gap-3 font-semibold tracking-tight min-w-0 shrink">
-        <img src="logo.svg?v=2" alt="ChitCat" class="h-12 w-12 md:h-18 md:w-20 shrink-0" />
+        <svg class="eyes shrink-0" width="42" height="26" viewBox="0 0 26 16" aria-hidden="true" focusable="false">
+            <circle cx="7" cy="8" r="6" fill="var(--butter)" stroke="var(--ink)" stroke-width="2"/>
+            <ellipse class="pupil" cx="7" cy="8" rx="1.6" ry="5" fill="var(--ink)"/>
+            <circle cx="19" cy="8" r="6" fill="var(--butter)" stroke="var(--ink)" stroke-width="2"/>
+            <ellipse class="pupil" cx="19" cy="8" rx="1.6" ry="5" fill="var(--ink)"/>
+          </svg>
       <div class="leading-tight">
         <span class="block lg:inline">ChitCat</span>
         <span class="hidden xl:inline text-neutral-500 font-normal"> • Premium West London Cat Sitting</span>
-        <span class="block text-xs leading-4 text-neutral-500 lg:hidden">Premium West London Cat Sitting</span>
+        <span class="hidden sm:block text-xs leading-4 text-neutral-500 lg:hidden">Premium West London Cat Sitting</span>
       </div>
       </a>
       <nav class="hidden md:flex items-center gap-6 text-sm">
       <a href="#about" class="hover:brand-text">About</a>
-      <a href="#reviews" class="hover:brand-text">Reviews</a>
       <a href="#pricing" class="hover:brand-text">Pricing</a>
+      <a href="#reviews" class="hover:brand-text">Reviews</a>
       <a href="#faq" class="hover:brand-text">FAQ</a>
     </nav>
 <div class="flex items-center gap-2 shrink-0">
@@ -88,8 +93,8 @@
     <nav class="md:hidden border-t border-neutral-200/60 overflow-x-auto">
       <div class="flex gap-5 px-4 py-2 text-sm whitespace-nowrap">
         <a href="#about" class="py-1">About</a>
-        <a href="#reviews" class="py-1">Reviews</a>
         <a href="#pricing" class="py-1">Pricing</a>
+          <a href="#reviews" class="py-1">Reviews</a>
         <a href="#faq" class="py-1">FAQ</a>
         <a href="#policies" class="py-1">Policies</a>
       </div>
@@ -99,9 +104,30 @@
   <!-- 1. Hero: headline, trust, and the quote tool together -->
   <section id="home" class="relative overflow-hidden">
     <div class="absolute inset-0 -z-10 hero-bg"></div>
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-8 lg:pt-16 pb-10 md:pb-14">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-6 lg:pt-10 pb-10 md:pb-14">
       <div class="grid items-start gap-10 lg:grid-cols-[1fr_minmax(360px,420px)]">
         <div class="flex flex-col">
+                    <div class="relative mb-4 w-full max-w-[430px]">
+            <svg viewBox="0 0 480 140" class="block h-auto w-full" fill="none" stroke="var(--ink)"
+                 stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <g vector-effect="non-scaling-stroke">
+                <g transform="translate(96,128)">
+                  <path d="M -30 -6 C -62 -2 -76 -22 -68 -42 C -64 -50 -54 -46 -58 -38 C -64 -24 -54 -16 -28 -18 Z" fill="var(--cream)"/>
+                  <path d="M -32 -104 L -20 -86 C -10 -96 10 -96 20 -86 L 32 -104 L 36 -82 C 42 -64 36 -52 26 -48 C 40 -40 46 -22 46 -6 C 46 0 40 3 32 3 L -32 3 C -40 3 -46 0 -46 -8 C -46 -24 -40 -40 -26 -48 C -36 -52 -42 -64 -36 -82 Z" fill="var(--cream)"/>
+                  <path d="M -22 3 C -22 -7 -8 -7 -8 3 M 8 3 C 8 -7 22 -7 22 3"/>
+                  <path d="M -20 -76 C -16 -83 -8 -83 -4 -76 M 4 -76 C 8 -83 16 -83 20 -76"/>
+                  <ellipse cx="0" cy="-67" rx="4" ry="3" fill="var(--ink)" stroke="none"/>
+                  <path d="M -9 -62 c3 4.5 8 4.5 9 0 M 0 -62 c1 4.5 6 4.5 9 0"/>
+                </g>
+                <path d="M 206 4 H 414 C 428 4 440 18 440 32 V 80 C 440 94 428 108 414 108 H 206 C 192 108 180 94 180 80 L 180 76 C 170 76 156 72 142 62 C 158 70 170 72 180 52 L 180 32 C 180 18 192 4 206 4 Z" fill="var(--butter)"/>
+              </g>
+            </svg>
+            <span class="absolute flex items-center justify-center text-center"
+                  style="left:37.5%;top:2.9%;width:54.2%;height:74.3%">
+              <span class="display leading-[1.12] text-[16px] sm:text-[19px] lg:text-[23px]">No drama.<br>Just purrs.</span>
+            </span>
+          </div>
+
           <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
             Loving, reliable <span class="brand-text">in‑home cat care</span> in Ealing and West London
           </h1>
@@ -109,39 +135,31 @@
             <path d="M2 16c40 8 90 4 130-4s78-12 104 6c10 7 16 0 10-6" stroke="var(--tang)" stroke-width="6" stroke-linecap="round"/>
           </svg>
           <p class="mt-4 md:mt-5 text-base sm:text-lg text-neutral-700">Daily visits and overnights tailored to your cat’s routine. Photos and videos every visit. Clear communications.</p>
-          <p class="mt-4 md:mt-5">
-            <span class="tagline inline-block px-5 py-2.5 text-lg sm:text-xl md:text-2xl">No drama. Just purrs.</span>
-          </p>
-          <p class="mt-4 md:mt-5 text-base sm:text-lg text-neutral-700">Covering Ealing, Acton, Hanwell and Chiswick. I take bookings in other areas on request and will let you know based on the distance.</p>
-          <div class="order-3 lg:order-none mt-6 flex flex-wrap items-center gap-3 text-sm">
+          <div class="order-2 lg:order-none mt-6 flex flex-wrap items-center gap-3 text-sm">
             <span class="chip inline-flex items-center gap-2 px-3.5 py-1.5">✅ Fully insured</span>
             <span class="chip inline-flex items-center gap-2 px-3.5 py-1.5">🪪 DBS checked</span>
             <span class="chip inline-flex items-center gap-2 px-3.5 py-1.5">🎓 Pet First Aid &amp; Cat Care certified</span>
-            <span class="chip inline-flex items-center gap-2 px-3.5 py-1.5">💊 Medication admin</span>
-            <span class="chip inline-flex items-center gap-2 px-3.5 py-1.5">📸 Photo updates</span>
-            <span class="chip inline-flex items-center gap-2 px-3.5 py-1.5">🤝 Free meet &amp; greet</span>
           </div>
-          <div class="order-1 lg:order-none mt-6 lg:mt-8 flex flex-col sm:flex-row gap-3">
-            
-  <a href="#quote"
-     class="inline-flex w-full sm:w-auto items-center justify-center btn-brand rounded-full px-5 py-3 text-white font-medium shadow min-h-[48px]">
-    Get an instant quote
-  </a>
 
-  <a href="#contact" data-open-form
-     class="inline-flex w-full sm:w-auto items-center justify-center btn-ghost px-5 py-3 font-medium hover:border-neutral-400 min-h-[48px]">
-    Contact me
-  </a>
-</div>
-          <p class="order-2 lg:order-none mt-3 text-xs text-neutral-500">
-I’ll confirm availability by email or WhatsApp. Meet &amp; Greet + full intake happens after you’re happy to book.
-</p>
-          <div class="ears order-4 lg:order-none mt-10 max-w-sm">
-            <figure class="overflow-hidden rounded-[22px] border-2 border-[color:var(--ink)] bg-white p-2">
-              <img src="sam-with-gnocchi.jpg" fetchpriority="high" alt="Sam holding her grey and white cat Gnocchi close to her cheek, both looking at the camera" width="2880" height="2160" decoding="async" class="w-full rounded-[14px] object-cover" style="aspect-ratio:4/5">
-            </figure>
+          <div class="order-3 lg:order-none mt-8 lg:mt-10 grid grid-cols-3 gap-2.5 sm:gap-3 text-center">
+            <div class="rounded-[22px] bg-lilac p-3 sm:p-4">
+              <div class="text-xl sm:text-2xl font-extrabold leading-none">20+</div>
+              <div class="mt-1.5 text-xs sm:text-sm text-neutral-600">Five-star reviews on Rover</div>
+            </div>
+            <div class="rounded-[22px] bg-lemon p-3 sm:p-4">
+              <div class="text-xl sm:text-2xl font-extrabold leading-none">15</div>
+              <div class="mt-1.5 text-xs sm:text-sm text-neutral-600">Families who book me again and again</div>
+            </div>
+            <div class="rounded-[22px] bg-sky p-3 sm:p-4">
+              <div class="text-xl sm:text-2xl font-extrabold leading-none">Every visit</div>
+              <div class="mt-1.5 text-xs sm:text-sm text-neutral-600">Photo &amp; video update, without being asked</div>
+            </div>
           </div>
-        </div>
+          <figure class="order-3 lg:order-none mt-6 border-l-[3px] pl-4" style="border-color:var(--tang)">
+            <blockquote class="text-base text-neutral-700">“Sam is so fabulous that I feel at ease to leave my nervous cat with her. She sent me videos and photos and updates every visit.”</blockquote>
+            <figcaption class="mt-2 text-sm text-neutral-600">⭐️⭐️⭐️⭐️⭐️ a nervous cat’s human, on Rover</figcaption>
+          </figure>
+                  </div>
         <div id="quote" class="card scroll-mt-24 p-6 md:p-7">
           <h2 class="text-xl font-semibold">Get an instant price</h2>
           <p class="mt-1 text-sm text-neutral-500">Get a ballpark figure. I’ll confirm after a quick chat and a free meet &amp; greet.</p>
@@ -201,10 +219,10 @@ I’ll confirm availability by email or WhatsApp. Meet &amp; Greet + full intake
             </div>
           </div>
 
-          <div class="sm:col-span-2 flex flex-wrap gap-3">
+          <div class="sm:col-span-2 grid grid-cols-2 gap-2.5">
             <!-- EMAIL is a link, not a button -->
-            <a id="emailQuoteBtn" href="mailto:hello.chitcat@gmail.com" class="inline-flex items-center justify-center btn-brand rounded-full px-5 py-3 text-white font-medium shadow">Email me to book</a>
-            <a href="https://wa.me/447455567874?text=Hi%20ChitCat%2C%20can%20I%20check%20availability%3F" target="_blank" rel="noopener" class="inline-flex items-center justify-center btn-ghost px-5 py-3 font-medium hover:border-neutral-400">WhatsApp me to book</a>
+            <a id="emailQuoteBtn" href="mailto:hello.chitcat@gmail.com" class="inline-flex items-center justify-center text-center btn-brand rounded-full px-2 py-3 text-white text-[15px] font-medium shadow min-h-[48px]">Email to book</a>
+            <a href="https://wa.me/447455567874?text=Hi%20ChitCat%2C%20can%20I%20check%20availability%3F" target="_blank" rel="noopener" class="inline-flex items-center justify-center text-center btn-ghost px-2 py-3 text-[15px] font-medium hover:border-neutral-400 min-h-[48px]">WhatsApp to book</a>
           </div>
         </form>
           <p class="mt-2 text-xs text-neutral-500">
@@ -218,149 +236,31 @@ I’ll confirm availability by email or WhatsApp. Meet &amp; Greet + full intake
     </div>
   </section>
 
-  <!-- 2. Proof, in one thin band -->
-  <section class="bg-white border-y border-neutral-200/70">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
-      <div class="grid sm:grid-cols-3 gap-6 text-center">
-    <div class="rounded-[28px] bg-lilac p-6">
-      <div class="text-3xl font-extrabold">20+</div>
-      <div class="text-sm text-neutral-600">Five-star reviews on Rover</div>
-    </div>
-    <div class="rounded-[28px] bg-lemon p-6">
-      <div class="text-3xl font-extrabold">15</div>
-      <div class="text-sm text-neutral-600">Families who book me again and again</div>
-    </div>
-    <div class="rounded-[28px] bg-sky p-6">
-      <div class="text-3xl font-extrabold">Every visit</div>
-      <div class="text-sm text-neutral-600">Photo &amp; video update, without being asked</div>
-    </div>
-  </div>
-    </div>
-  </section>
-
-  <!-- 3. Prices -->
-  <section id="pricing" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 md:py-20 scroll-mt-24">
-    <h2 class="text-3xl font-bold tracking-tight">What it costs</h2>
-    
-
-  <!-- one container, hairline dividers, instead of four separate cards -->
-  <div class="mt-8 grid gap-px overflow-hidden rounded-[28px] overflow-hidden border border-[color:var(--hairline)] bg-[color:var(--hairline)] sm:grid-cols-2 lg:grid-cols-4">
-    <div class="tile-butter p-6">
-      <h3 class="font-semibold">Daily Visit — 30 min</h3>
-      <p class="mt-1 text-sm text-neutral-600">One focused visit</p>
-      <p class="mt-4 text-2xl font-extrabold">from £15<span class="text-sm font-medium text-neutral-500"> / visit</span></p>
-      <ul class="mt-3 space-y-1 text-sm text-neutral-600">
-        <li>Routine care + photos/videos</li>
-        <li>Light home care (plants/bins/lights)</li>
-      </ul>
-    </div>
-    <div class="tile-mint p-6">
-      <h3 class="font-semibold">Daily Visit — 60 min</h3>
-      <p class="mt-1 text-sm text-neutral-600">Extra time for play, seniors, or multi-cat homes</p>
-      <p class="mt-4 text-2xl font-extrabold">from £25<span class="text-sm font-medium text-neutral-500"> / visit</span></p>
-      <ul class="mt-3 space-y-1 text-sm text-neutral-600">
-        <li>Everything in 30 min, plus extended enrichment</li>
-      </ul>
-    </div>
-    <div class="tile-lilac p-6">
-      <h3 class="font-semibold">Two Visits / Day</h3>
-      <p class="mt-1 text-sm text-neutral-600">2 × 30 minutes (AM + PM)</p>
-      <p class="mt-4 text-2xl font-extrabold">from £28<span class="text-sm font-medium text-neutral-500"> / day</span></p>
-      <ul class="mt-3 space-y-1 text-sm text-neutral-600">
-        <li>Morning + evening windows</li>
-        <li>2 × 60 min available — ask for a quote</li>
-      </ul>
-    </div>
-    <div class="tile-peach p-6">
-      <h3 class="font-semibold">Overnight Stays</h3>
-      <p class="mt-1 text-sm text-neutral-600">In-home 10–12h (e.g., 20:00–07:00)</p>
-      <p class="mt-4 text-2xl font-extrabold">from £60<span class="text-sm font-medium text-neutral-500"> / night</span></p>
-      <ul class="mt-3 space-y-1 text-sm text-neutral-600">
-        <li>Evening &amp; morning care</li>
-        <li>Flexible starts by agreement</li>
-      </ul>
-    </div>
-  </div>
-
-  <h3 class="mt-12 text-xl font-semibold">Rates and supplements</h3>
-
-  <!-- the saving, the one block given colour -->
-  <div class="mt-5 rounded-[28px] border border-violet-200 bg-lilac p-6 md:p-8">
-    <div class="flex flex-wrap items-center justify-between gap-3">
-      <h4 class="font-semibold">Staying away 14 nights or more?</h4>
-      <span class="inline-flex items-center rounded-full bg-white/80 px-3 py-1 text-xs font-medium ring-1 ring-violet-200">
-        Long-stay rates apply automatically
-      </span>
-    </div>
-    <dl class="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-3">
-      <div class="card-quiet p-4">
-        <dt class="text-sm text-neutral-600">30-minute visit</dt>
-        <dd class="mt-1 text-2xl font-extrabold brand-text">£13.50<span class="text-sm font-medium text-neutral-500"> / visit</span></dd>
-        <p class="mt-1 text-xs text-neutral-500">Usually £15</p>
-      </div>
-      <div class="card-quiet p-4">
-        <dt class="text-sm text-neutral-600">60-minute visit</dt>
-        <dd class="mt-1 text-2xl font-extrabold brand-text">£23.50<span class="text-sm font-medium text-neutral-500"> / visit</span></dd>
-        <p class="mt-1 text-xs text-neutral-500">Usually £25</p>
-      </div>
-      <div class="card-quiet p-4">
-        <dt class="text-sm text-neutral-600">Overnight stay</dt>
-        <dd class="mt-1 text-2xl font-extrabold brand-text">£57<span class="text-sm font-medium text-neutral-500"> / night</span></dd>
-        <p class="mt-1 text-xs text-neutral-500">Usually £60</p>
-      </div>
-    </dl>
-  </div>
-
-  <!-- included and supplements share one card now -->
-  <div class="mt-4 card p-6 md:p-8">
-    <div class="grid gap-8 md:grid-cols-2 md:gap-0 md:divide-x md:divide-[color:var(--hairline)]">
-      <div class="md:pr-8">
-        <h4 class="font-semibold">Included, at no extra charge</h4>
-        <ul class="mt-4 space-y-2 text-sm text-neutral-700">
-          <li class="flex gap-3"><span aria-hidden="true" class="brand-text">✔</span><span><strong>Extra cats.</strong> The price is the same however many cats you have.</span></li>
-          <li class="flex gap-3"><span aria-hidden="true" class="brand-text">✔</span><span><strong>Simple medication</strong>, oral or topical.</span></li>
-          <li class="flex gap-3"><span aria-hidden="true" class="brand-text">✔</span><span><strong>Travel</strong> anywhere in the areas I cover.</span></li>
-          <li class="flex gap-3"><span aria-hidden="true" class="brand-text">✔</span><span><strong>Short notice.</strong> Booking within 48 hours costs no extra.</span></li>
-        </ul>
-      </div>
-      <div class="md:pl-8">
-        <h4 class="font-semibold">Supplements</h4>
-        <ul class="mt-4 space-y-2 text-sm text-neutral-700">
-          <li class="flex items-baseline justify-between gap-4">
-            <span>Peak dates: bank holidays, Christmas, New Year</span>
-            <span class="whitespace-nowrap text-right font-semibold">+£3.50 / visit<br>£69 / overnight</span>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </div>
-
-  <h4 class="mt-10 font-semibold">Where I cover</h4>
-  <p class="mt-2 max-w-3xl text-sm text-neutral-700">
-    <strong>Ealing, Hanwell, Northfields, West Ealing, Perivale, Acton and Chiswick</strong> are covered at the rates
-    above with no travel charge. I do take bookings further out, though for those I usually ask for either two visits
-    a day or a booking of five days or more, so that the journey makes sense at both ends. Get in touch and I will quote you.
-  </p>
-
-  <div class="mt-12 card p-6 md:p-8">
-    <div class="h-1.5 w-16 rounded-full"
-         style="background: linear-gradient(90deg, var(--brand-600), var(--accent-1));"></div>
-    <h3 class="mt-4 text-xl font-semibold">Cheaper than a cattery, and your cat never leaves home</h3>
-    <p class="mt-3 max-w-3xl text-neutral-700">A fortnight of daily visits comes to £189, and your cat never leaves the flat. Two weeks of boarding in London averages around £457, plus the carrier, the drive, and a cat who spends the first two days hiding under something.</p>
-    <p class="mt-3 max-w-3xl text-neutral-700">Every visit is covered by £1m public liability insurance and I am DBS checked. You get a written report with photos or a short video before I leave, every single time.</p>
-    <p class="mt-3 max-w-3xl text-neutral-700">Fifteen families have booked me again and again. You can read all my reviews on <a class="underline" href="https://www.rover.com/members/samanta-c-your-local-cat-enthusiast/" target="_blank" rel="noopener">Rover</a>.</p>
-  </div>
-
-  <p class="mt-6 text-sm text-neutral-500">
-    Prices are starting points; your quote is confirmed after a quick chat. Simple oral/topical meds are included.
-  </p>
-  </section>
-
-  <!-- 4. Everything that builds trust, in one place -->
   <section id="about" class="band-violet scroll-mt-24">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 md:py-20">
-      <h2 class="text-3xl font-bold tracking-tight">Why people book me again</h2>
-      <p class="mt-3 text-neutral-700">Hi, I’m Sam! I built ChitCat to give London cats calm, reliable care in their own homes - no stressy catteries, no rushed drop‑ins. Clear communication, tidy homes, happy cats.</p>
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-11 md:py-16">
+      
+      <div class="grid items-center gap-8 md:gap-12 md:grid-cols-[minmax(0,1fr)_minmax(240px,320px)]">
+          <div>
+            <h2 class="text-3xl lg:text-4xl font-bold tracking-tight">Why people book me again</h2>
+            <p class="mt-4 text-base sm:text-lg text-neutral-700">Hi, I’m Sam! I built ChitCat to give London cats calm, reliable care in their own homes - no stressy catteries, no rushed drop‑ins. Clear communication, tidy homes, happy cats.</p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="chip inline-flex items-center px-3.5 py-1.5 text-sm">🐾 Cat-first handling</span>
+        <span class="chip inline-flex items-center px-3.5 py-1.5 text-sm">🧭 Respect for routines</span>
+        <span class="chip inline-flex items-center px-3.5 py-1.5 text-sm">🏷️ Transparent pricing, no upsell traps</span>
+        <span class="chip inline-flex items-center px-3.5 py-1.5 text-sm">🏡 Your house as you left it</span>
+        <span class="chip inline-flex items-center px-3.5 py-1.5 text-sm">🤝 Free meet &amp; greet</span>
+        <span class="chip inline-flex items-center px-3.5 py-1.5 text-sm">🔑 Keys stored off-site</span>
+            </div>
+          </div>
+          <div>
+            <div class="ears">
+              <figure class="overflow-hidden rounded-[22px] border-2 border-[color:var(--ink)] bg-white p-2">
+                <img src="sam-with-gnocchi.jpg" loading="lazy" alt="Sam holding her grey and white cat Gnocchi close to her cheek, both looking at the camera" width="2880" height="2160" decoding="async" class="w-full rounded-[14px] object-cover" style="aspect-ratio:1/1">
+              </figure>
+            </div>
+            <p class="mt-3 text-sm text-neutral-600">Me and Gnocchi, my own cat and the reason ChitCat exists.</p>
+          </div>
+        </div>
       <div class="mt-8 grid gap-6 md:grid-cols-3">
       <div class="card p-6">
         <svg width="68" height="44" viewBox="0 0 72 46" aria-hidden="true"><path d="M8 44c0-18 12-28 28-28s28 10 28 28z" fill="var(--butter)" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/><path d="M18 20l-3-12 11 6M54 20l3-12-11 6" fill="var(--butter)" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/><circle cx="28" cy="30" r="2.5" fill="var(--ink)"/><circle cx="44" cy="30" r="2.5" fill="var(--ink)"/></svg>
@@ -379,15 +279,53 @@ I’ll confirm availability by email or WhatsApp. Meet &amp; Greet + full intake
       </div>
     </div>
 
-    <div class="mt-6 flex flex-wrap gap-2">
-        <span class="chip inline-flex items-center px-3.5 py-1.5 text-sm">🐾 Cat-first handling</span>
-        <span class="chip inline-flex items-center px-3.5 py-1.5 text-sm">🧭 Respect for routines</span>
-        <span class="chip inline-flex items-center px-3.5 py-1.5 text-sm">💬 Transparent pricing, no upsell traps</span>
-        <span class="chip inline-flex items-center px-3.5 py-1.5 text-sm">🏡 Your house as you left it</span>
-    </div>
+    
 
-    <div class="mt-10">
-      <h3 class="text-xl font-semibold">Every visit, the same way</h3>
+    
+    </div>
+  
+    
+            </section>
+
+      <!-- 3. Prices -->
+  <section id="pricing" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-11 md:py-16 scroll-mt-24">
+    <h2 class="text-3xl font-bold tracking-tight">What it costs</h2>
+    
+
+  <!-- one container, hairline dividers, instead of four separate cards -->
+  <div class="relative">
+          
+                    <div class="mt-8 grid gap-px overflow-hidden rounded-[28px] overflow-hidden border border-[color:var(--hairline)] bg-[color:var(--hairline)] sm:grid-cols-2 lg:grid-cols-4">
+          <div class="tile-butter flex flex-col p-6">
+            <p class="text-3xl font-extrabold leading-none tracking-tight"><span class="align-baseline text-base font-semibold text-neutral-500">from </span>£15</p>
+            <p class="mt-1.5 text-sm font-medium text-neutral-600">per visit</p>
+            <h3 class="mt-5 text-base font-semibold">Daily visit, 30 minutes</h3>
+            <p class="mt-1 text-sm text-neutral-600">One focused visit a day</p>
+          </div>
+          <div class="tile-mint flex flex-col p-6">
+            <p class="text-3xl font-extrabold leading-none tracking-tight"><span class="align-baseline text-base font-semibold text-neutral-500">from </span>£25</p>
+            <p class="mt-1.5 text-sm font-medium text-neutral-600">per visit</p>
+            <h3 class="mt-5 text-base font-semibold">Daily visit, 60 minutes</h3>
+            <p class="mt-1 text-sm text-neutral-600">More time for play, seniors or multi-cat homes</p>
+          </div>
+          <div class="tile-lilac flex flex-col p-6">
+            <p class="text-3xl font-extrabold leading-none tracking-tight"><span class="align-baseline text-base font-semibold text-neutral-500">from </span>£28</p>
+            <p class="mt-1.5 text-sm font-medium text-neutral-600">per day</p>
+            <h3 class="mt-5 text-base font-semibold">Two visits a day</h3>
+            <p class="mt-1 text-sm text-neutral-600">Morning and evening, 30 minutes each</p>
+          </div>
+          <div class="tile-peach flex flex-col p-6">
+            <p class="text-3xl font-extrabold leading-none tracking-tight"><span class="align-baseline text-base font-semibold text-neutral-500">from </span>£60</p>
+            <p class="mt-1.5 text-sm font-medium text-neutral-600">per night</p>
+            <h3 class="mt-5 text-base font-semibold">Overnight stay</h3>
+            <p class="mt-1 text-sm text-neutral-600">In your home, 10 to 12 hours</p>
+          </div>
+        </div>
+        </div>
+
+        <!-- what the price buys, so the tiles stay comparable -->
+        <div class="mt-8">
+      <h3 class="text-xl font-semibold">What every visit includes, whichever you choose</h3>
       <ol class="mt-5 grid gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-4">
         <li class="flex gap-3">
           <span class="chip inline-flex h-7 w-7 shrink-0 items-center justify-center text-xs font-bold">1</span>
@@ -424,72 +362,78 @@ I’ll confirm availability by email or WhatsApp. Meet &amp; Greet + full intake
       </ol>
     </div>
 
-    <div class="mt-6 grid gap-6 md:grid-cols-2">
-        <div class="card overflow-hidden">
-  <div class="included-bg p-6 md:p-8">
-    <h3 class="text-xl font-semibold brand-text">What’s included</h3>
-    <ul class="mt-4 space-y-2 text-neutral-700">
-      <li>• Feeding, fresh water, litter refresh</li>
-      <li>• Playtime / cuddles (cat-dependent!)</li>
-      <li>• Daily video, photo & message updates</li>
-      <li>• Light home care: plants, bins, blinds/lights</li>
-      <li>• Simple meds as instructed</li>
-    </ul>
-    <p class="mt-4 text-sm text-neutral-600">Need something special? Add it in your message below.</p>
-      </div> <!-- end .included-bg -->
-      </div>
-        <div class="card p-6 md:p-8">
-          <h3 class="text-xl font-semibold">How I work</h3>
-          <ol class="mt-4 divide-y divide-[color:var(--hairline)]">
-    <li class="flex items-start gap-3 py-3 first:pt-0">
-      <span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-semibold ring-1 ring-neutral-200" style="background: var(--lilac-50);">1</span>
-      <div>
-        <div class="font-medium">Check dates &amp; estimate</div>
-        <div class="text-sm text-neutral-600">Email/WhatsApp. Reply within 24h</div>
-      </div>
-    </li>
-    <li class="flex items-start gap-3 py-3">
-      <span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-semibold ring-1 ring-neutral-200" style="background: var(--lemon-50);">2</span>
-      <div>
-        <div class="font-medium">Reserve</div>
-        <div class="text-sm text-neutral-600">No deposit! Pay 24h before</div>
-      </div>
-    </li>
-    <li class="flex items-start gap-3 py-3">
-      <span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-semibold ring-1 ring-neutral-200" style="background: var(--sky-50);">3</span>
-      <div>
-        <div class="font-medium">Meet &amp; greet (free)</div>
-        <div class="text-sm text-neutral-600">Routines, meds, vet, keys</div>
-      </div>
-    </li>
-    <li class="flex items-start gap-3 py-3">
-      <span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-semibold ring-1 ring-neutral-200" style="background: var(--lilac-50);">4</span>
-      <div>
-        <div class="font-medium">Visits</div>
-        <div class="text-sm text-neutral-600">Report + photos every visit. Simple meds included</div>
-      </div>
-    </li>
-    <li class="flex items-start gap-3 py-3 last:pb-0">
-      <span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-semibold ring-1 ring-neutral-200" style="background: var(--lemon-50);">5</span>
-      <div>
-        <div class="font-medium">Keys</div>
-        <div class="text-sm text-neutral-600">Off-site storage. Optional key holding</div>
-      </div>
-    </li>
-  </ol>
-        </div>
-      </div>
-    </div>
-  </section>
+        <h3 class="mt-10 text-xl font-semibold">Rates and supplements</h3>
 
+  <!-- the saving, the one block given colour -->
+  <div class="mt-5 rounded-[28px] border border-violet-200 bg-lilac p-5 md:p-6">
+    <div class="flex flex-wrap items-center justify-between gap-3">
+      <h4 class="font-semibold">Staying away 14 nights or more?</h4>
+      <span class="inline-flex items-center rounded-full bg-white/80 px-3 py-1 text-xs font-medium ring-1 ring-violet-200">
+        Long-stay rates apply automatically
+      </span>
+    </div>
+    <dl class="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-3">
+      <div class="card-quiet p-4">
+        <dt class="text-sm text-neutral-600">30-minute visit</dt>
+        <dd class="mt-1 text-2xl font-extrabold brand-text">£13.50<span class="text-sm font-medium text-neutral-500"> / visit</span></dd>
+        <p class="mt-1 text-xs text-neutral-500">Usually £15</p>
+      </div>
+      <div class="card-quiet p-4">
+        <dt class="text-sm text-neutral-600">60-minute visit</dt>
+        <dd class="mt-1 text-2xl font-extrabold brand-text">£23.50<span class="text-sm font-medium text-neutral-500"> / visit</span></dd>
+        <p class="mt-1 text-xs text-neutral-500">Usually £25</p>
+      </div>
+      <div class="card-quiet p-4">
+        <dt class="text-sm text-neutral-600">Overnight stay</dt>
+        <dd class="mt-1 text-2xl font-extrabold brand-text">£57<span class="text-sm font-medium text-neutral-500"> / night</span></dd>
+        <p class="mt-1 text-xs text-neutral-500">Usually £60</p>
+      </div>
+    </dl>
+  </div>
+
+  <!-- included and supplements share one card now -->
+  <div class="mt-4 card p-6 md:p-8">
+          <h4 class="font-semibold">Included, at no extra charge</h4>
+          <ul class="mt-4 grid gap-x-10 gap-y-2.5 sm:grid-cols-2">
+            <li class="flex gap-3"><span aria-hidden="true" class="brand-text">✔</span><span><strong>Extra cats.</strong> The price is the same however many cats you have.</span></li>
+            <li class="flex gap-3"><span aria-hidden="true" class="brand-text">✔</span><span><strong>Simple medication</strong>, oral or topical.</span></li>
+            <li class="flex gap-3"><span aria-hidden="true" class="brand-text">✔</span><span><strong>Travel</strong> anywhere in the areas I cover.</span></li>
+            <li class="flex gap-3"><span aria-hidden="true" class="brand-text">✔</span><span><strong>Short notice.</strong> Booking within 48 hours costs no extra.</span></li>
+          </ul>
+          <div class="mt-7 border-t border-[color:var(--hairline)] pt-6">
+            <div class="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2">
+              <h4 class="font-semibold">Supplements</h4>
+              <p>Peak dates, meaning bank holidays, Christmas and New Year: <strong>+£3.50 per visit</strong> and <strong>£69 per overnight</strong>.</p>
+            </div>
+          </div>
+        </div>
+
+  <h4 class="mt-9 font-semibold">Where I cover</h4>
+  <p class="mt-2 max-w-3xl text-sm text-neutral-700">
+    <strong>Ealing, Hanwell, Northfields, West Ealing, Perivale, Acton and Chiswick</strong> are covered at the rates
+    above with no travel charge. I do take bookings further out, though for those I usually ask for either two visits
+    a day or a booking of five days or more, so that the journey makes sense at both ends. Get in touch and I will quote you.
+  </p>
+
+  <div class="mt-10 card p-6 md:p-8">
+    <h3 class="mt-4 text-xl font-semibold">Cheaper than a cattery, and your cat never leaves home</h3>
+    <p class="mt-3 max-w-3xl text-neutral-700">A fortnight of daily visits comes to £189, and your cat never leaves the flat. Two weeks of boarding in London averages around £457, plus the carrier, the drive, and a cat who spends the first two days hiding under something.</p>
+    <p class="mt-3 max-w-3xl text-neutral-700">Every visit is covered by £1m public liability insurance and I am DBS checked. You get a written report with photos or a short video before I leave, every single time.</p>
+    <p class="mt-3 max-w-3xl text-neutral-700">Fifteen families have booked me again and again. You can read all my reviews on <a class="underline" href="https://www.rover.com/members/samanta-c-your-local-cat-enthusiast/" target="_blank" rel="noopener">Rover</a>.</p>
+  </div>
+
+  <p class="mt-6 text-sm text-neutral-500">
+    Prices are starting points; your quote is confirmed after a quick chat. Simple oral/topical meds are included.
+  </p>
+  </section>
   <!-- 5. Reviews as a quote strip -->
-  <section id="reviews" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 md:py-20 scroll-mt-24">
+  <section id="reviews" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-11 md:py-16 scroll-mt-24">
     <div class="flex justify-center">
       <span class="chip inline-flex items-center px-3.5 py-1.5 text-xs font-medium">⭐️⭐️⭐️⭐️⭐️ Rated by West London cat parents</span>
     </div>
 
     <h2 class="mt-4 text-center text-3xl font-bold tracking-tight">Loved by cats, trusted by humans</h2>
-    <div class="mt-8 grid gap-8 md:grid-cols-3">
+              <div class="mt-8 grid gap-8 md:grid-cols-3">
       <figure>
         <blockquote class="mt-4 text-neutral-800">“Sam is so fabulous that I feel at ease to leave my nervous cat with her. She sent me videos and photos and updates every visit. And found the house as clean as before we left. She spent time to comfort and calm my nervous and territorial cat.”</blockquote>
         <figcaption class="mt-3 text-sm text-neutral-600">— a nervous cat’s human</figcaption>
@@ -510,7 +454,7 @@ I’ll confirm availability by email or WhatsApp. Meet &amp; Greet + full intake
 
   <!-- 6. Good to know: FAQ and policies together -->
   <section id="faq" class="bg-white border-y border-neutral-200/70 scroll-mt-24">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 md:py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-11 md:py-16">
       <h2 class="text-3xl font-bold tracking-tight">Good to know</h2>
       <div id="faq-list"><div class="mt-6 divide-y divide-[color:var(--hairline)] overflow-hidden card">
 
@@ -697,7 +641,7 @@ I’ll confirm availability by email or WhatsApp. Meet &amp; Greet + full intake
   </section>
 
   <!-- 7. One closing band -->
-  <section id="contact" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 md:py-20 scroll-mt-24">
+  <section id="contact" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-11 md:py-16 scroll-mt-24">
     <div class="grid gap-10 md:grid-cols-2 md:items-start">
       <div>
         <h2 class="text-3xl font-bold tracking-tight">Travel without cat-guilt. I’ve got this.</h2>
@@ -772,9 +716,47 @@ I’ll confirm availability by email or WhatsApp. Meet &amp; Greet + full intake
           </form>
       </div>
 </details>
-      </div>
+                </div>
       <div class="card p-6 md:p-8">
-        <h3 class="text-xl font-semibold">Get in touch</h3>
+        <h3 class="text-xl font-semibold">How I work</h3>
+          <ol class="mt-4 divide-y divide-[color:var(--hairline)]">
+    <li class="flex items-start gap-3 py-3 first:pt-0">
+      <span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-semibold ring-1 ring-neutral-200" style="background: var(--lilac-50);">1</span>
+      <div>
+        <div class="font-medium">Check dates &amp; estimate</div>
+        <div class="text-sm text-neutral-600">Email/WhatsApp. Reply within 24h</div>
+      </div>
+    </li>
+    <li class="flex items-start gap-3 py-3">
+      <span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-semibold ring-1 ring-neutral-200" style="background: var(--lemon-50);">2</span>
+      <div>
+        <div class="font-medium">Reserve</div>
+        <div class="text-sm text-neutral-600">No deposit! Pay 24h before</div>
+      </div>
+    </li>
+    <li class="flex items-start gap-3 py-3">
+      <span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-semibold ring-1 ring-neutral-200" style="background: var(--sky-50);">3</span>
+      <div>
+        <div class="font-medium">Meet &amp; greet (free)</div>
+        <div class="text-sm text-neutral-600">Routines, meds, vet, keys</div>
+      </div>
+    </li>
+    <li class="flex items-start gap-3 py-3">
+      <span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-semibold ring-1 ring-neutral-200" style="background: var(--lilac-50);">4</span>
+      <div>
+        <div class="font-medium">Visits</div>
+        <div class="text-sm text-neutral-600">Report + photos every visit. Simple meds included</div>
+      </div>
+    </li>
+    <li class="flex items-start gap-3 py-3 last:pb-0">
+      <span class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-semibold ring-1 ring-neutral-200" style="background: var(--lemon-50);">5</span>
+      <div>
+        <div class="font-medium">Keys</div>
+        <div class="text-sm text-neutral-600">Off-site storage. Optional key holding</div>
+      </div>
+    </li>
+  </ol>
+        
         <div class="mt-6 card-quiet p-4 text-sm text-neutral-700">
             <p><strong>Hours:</strong> 7am - 8pm daily</p>
             <p class="mt-1"><strong>Contact:</strong> +44 7455 567874 </p>
@@ -785,11 +767,16 @@ I’ll confirm availability by email or WhatsApp. Meet &amp; Greet + full intake
   </section>
 
 <footer class="border-t border-neutral-200/70">
-  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 md:py-10 grid grid-cols-2 md:grid-cols-3 gap-x-6 gap-y-6 items-start text-sm text-neutral-600 text-left">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 md:py-10 grid grid-cols-2 md:grid-cols-3 gap-x-6 gap-y-6 items-start text-sm text-neutral-600 text-left">
     <!-- Brand column: full width on mobile, its own column from md -->
     <div class="col-span-2 md:col-span-1">
       <div class="flex items-center gap-3 font-semibold text-neutral-900">
-        <img src="logo.svg?v=2" alt="ChitCat" class="h-10 w-auto md:h-14" />
+        <svg class="eyes shrink-0" width="36" height="22" viewBox="0 0 26 16" aria-hidden="true" focusable="false">
+          <circle cx="7" cy="8" r="6" fill="var(--butter)" stroke="var(--ink)" stroke-width="2"/>
+          <ellipse class="pupil" cx="7" cy="8" rx="1.6" ry="5" fill="var(--ink)"/>
+          <circle cx="19" cy="8" r="6" fill="var(--butter)" stroke="var(--ink)" stroke-width="2"/>
+          <ellipse class="pupil" cx="19" cy="8" rx="1.6" ry="5" fill="var(--ink)"/>
+          </svg>
         <span>ChitCat</span>
       </div>
       <p class="mt-2">London, UK</p>
